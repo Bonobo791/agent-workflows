@@ -134,6 +134,7 @@ Inputs by writers and reviewers:
 
 ## Tests and changes
 
+- Test core mechanics, not scenarios. Test each mechanic in isolation with invariants (rules that always hold) and metamorphic properties (change one input, check the direction of the result) over generated inputs. Never assert on one named scenario, date, seed or exact outcome. Every test must fail when its mechanic is broken.
 - Every behaviour change needs a test in `tests/test_run.py`. Run the full suite before reporting done.
 - Fix a bug at the root, once, and add a regression test that fails without the fix.
 - Report exactly what changed and what was not run. A live campaign run costs money and needs owner approval.
